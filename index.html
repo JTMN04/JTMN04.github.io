@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Justin Towa | Computer Science Portfolio</title>
+<meta name="description" content="Justin Towa — Computer Science student at Copperbelt University, aspiring software engineer and builder of practical digital solutions.">
+<style>
+  :root{
+    --bg:#0e1116; --panel:#161b22; --line:#262d38; --text:#e6e9ee; --muted:#98a2b3;
+    --accent:#f5a524; --accent2:#4cc9f0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:64px}
+  body{background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+
+  nav{position:sticky;top:0;z-index:10;background:rgba(14,17,22,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:22px;align-items:center;height:56px;overflow-x:auto}
+  nav a{color:var(--muted);font-size:.95rem;white-space:nowrap}
+  nav a:hover{color:var(--text);text-decoration:none}
+
+  header.hero{padding:88px 0 64px;border-bottom:1px solid var(--line);
+    background:
+      radial-gradient(600px 240px at 85% 0%,rgba(245,165,36,.12),transparent 70%),
+      linear-gradient(var(--line) 1px,transparent 1px) 0 0/100% 40px,
+      linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/40px 100%;
+    background-blend-mode:normal;background-color:var(--bg)}
+  .tag{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--accent);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+  h1{font-size:clamp(2.2rem,7vw,3.6rem);line-height:1.1;margin:10px 0 16px}
+  .lead{color:var(--muted);max-width:60ch;font-size:1.1rem}
+  .btn{display:inline-block;margin-top:26px;padding:11px 20px;border:1px solid var(--accent);border-radius:8px;color:var(--accent);font-weight:600}
+  .btn:hover{background:var(--accent);color:#111;text-decoration:none}
+  .github-btn{display: inline-flex; align-items: center; gap: 10px; padding: 12px 22px; margin-top: 12px; background: #24292f; color: #ffffff; border: 1px solid #444c56; border-radius: 8px; font-weight: 600; transition: all 0.25s ease;}
+  .github-btn:hover{background: #3b434b; color: #ffffff; transform: translateY(-2px); text-decoration: none;}
+
+  section{padding:64px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:1.6rem;margin-bottom:22px;display:flex;align-items:center;gap:12px}
+  h2::before{content:"";width:28px;height:3px;background:var(--accent);border-radius:2px}
+
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;margin-bottom:20px;transition:border-color .2s,transform .2s}
+  .card:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .card h3{font-size:1.25rem;margin-bottom:10px}
+  .card p{margin-bottom:8px;color:#cfd5de}
+  .card strong{color:var(--text)}
+  .stack{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.82rem;color:var(--accent2);margin-top:12px}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0 8px}
+  .gallery figure{min-width:0;background:#0d1117;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .gallery img{display:block;width:100%;height:310px;object-fit:contain;background:#090b10}
+  .gallery figcaption{padding:8px 10px;color:var(--muted);font-size:.82rem}
+  @media(max-width:520px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery img{height:250px}}
+
+  .skills{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+  .skills li{background:var(--panel);border:1px solid var(--line);padding:7px 14px;border-radius:999px;font-size:.92rem}
+
+  .contact-box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;display:grid;gap:10px}
+  .contact-box span{color:var(--muted);display:inline-block;min-width:90px}
+
+  footer{padding:30px 0;text-align:center;color:var(--muted);font-size:.85rem}
+  @media (max-width:520px){header.hero{padding:60px 0 44px} section{padding:48px 0}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="tag">Computer Science · Software Development</div>
+    <h1>Justin Towa</h1>
+    <p class="lead">Computer Science student at Copperbelt University in Zambia, interested in building useful software that solves real-world problems.</p>
+    <a class="btn" href="#projects">See my work</a>
+  </div>
+</header>
+
+<main>
+  <section id="about">
+    <div class="wrap">
+      <h2>About me</h2>
+      <p>I am a third-year Bachelor of Computer Science student at Copperbelt University, with my expected programme completion in 2028. I enjoy exploring software development, application design and technology-driven solutions to practical challenges. I am continually developing my programming and problem-solving skills, and I am looking for opportunities to learn, collaborate and gain hands-on experience in software engineering.</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+
+      <article class="card">
+        <h3>TeleChess</h3>
+        <p><strong>Problem:</strong> Playing chess remotely can lose the feel and interaction of a physical chessboard.</p>
+        <p><strong>Built:</strong> A student project concept for connecting physical chessboards so moves can be synchronised between players at different locations.</p>
+        <p>TeleChess combines a physical board with software to detect and communicate moves. The project explores sensor-based piece detection, move validation and real-time communication. I contribute to the research methodology and financial planning as part of the development team.</p>
+        <p class="stack">ESP32 · Sensors · Embedded systems · Real-time communication · Software design</p>
+      </article>
+
+      <article class="card">
+        <h3>Movee</h3>
+        <p><strong>Problem:</strong> Movie and TV fans often need to visit different sources to explore titles and find basic information.</p>
+        <p><strong>Built:</strong> A movie and TV discovery application that uses The Movie Database (TMDB) API to retrieve entertainment information.</p>
+        <p>Movee presents popular movies and TV shows, with individual detail pages showing information such as release year, country, runtime, rating, synopsis and tagline. The interface also includes search, favourites and media-focused browsing screens.</p>
+        <div class="gallery" aria-label="Movee application screenshots">
+          <figure><img src="assets/movee-home.jpg" alt="Movee home screen showing a featured movie, popular movies and TV shows" loading="lazy"><figcaption>Home and discovery screen</figcaption></figure>
+          <figure><img src="assets/movee-detail-requin.jpg" alt="Movee detail page for The Requin" loading="lazy"><figcaption>Movie information page</figcaption></figure>
+          <figure><img src="assets/movee-detail-peaky-blinders.jpg" alt="Movee detail page for Peaky Blinders" loading="lazy"><figcaption>TV show information page</figcaption></figure>
+        </div>
+        <p class="stack">TMDB API · REST API integration · Application development</p>
+      </article>
+
+      <article class="card">
+        <h3>Tiketi</h3>
+        <p><strong>Problem:</strong> Travellers need a more convenient way to find bus trips, book seats and keep track of their journeys.</p>
+        <p><strong>Building:</strong> A bus travel application concept focused on planning, booking and tracking trips.</p>
+        <p>The planned experience includes searching routes and travel dates, viewing bus operators and available seats, managing bookings and accessing ticket information. The project is being developed with a focus on a clear user experience and practical travel needs in Zambia.</p>
+        <div class="gallery" aria-label="Tiketi application screenshots">
+          <figure><img src="assets/tiketi-home.png" alt="Tiketi home screen for searching bus trips and viewing popular operators" loading="lazy"><figcaption>Trip search and operators</figcaption></figure>
+          <figure><img src="assets/tiketi-assigned-trips.png" alt="Tiketi assigned trips screen showing departure and route information" loading="lazy"><figcaption>Assigned trips</figcaption></figure>
+        </div>
+        <p class="stack">Flutter · Dart · Firebase / Cloud Firestore · UI/UX design</p>
+      </article>
+
+      <article class="card">
+        <h3>Fluent Motion</h3>
+        <p><strong>Problem:</strong> Spoken or written English can create communication barriers for people who use sign language.</p>
+        <p><strong>Built:</strong> An English-to-sign-language translation project that presents translated messages through an animated avatar.</p>
+        <p>Fluent Motion converts English input into sign-language movements displayed by an avatar, helping make messages more accessible through visual communication.</p>
+        <div class="gallery" aria-label="Fluent Motion screenshot">
+          <figure><img src="assets/fluent-motion-avatar.png" alt="Fluent Motion interface featuring an animated avatar" loading="lazy"><figcaption>Avatar-based signing interface</figcaption></figure>
+        </div>
+        <p class="stack">Language translation · Avatar animation · Accessibility technology</p>
+      </article>
+
+      <article class="card">
+        <h3>ExamBots Zambia</h3>
+        <p><strong>Problem:</strong> Learners can struggle to understand Maths and Science when explanations are not delivered in familiar local languages.</p>
+        <p><strong>Developing:</strong> An AI learning assistant concept for secondary-school learners in Zambia.</p>
+        <p>The concept focuses on voice-based learning support, beginning with Nyanja, and aims to make explanations of school topics more accessible. The proposed direction includes speech technology, AI-assisted explanations and curriculum-aligned learning resources.</p>
+        <div class="gallery" aria-label="ExamBots Zambia screenshot">
+          <figure><img src="assets/exambots-interface.png" alt="ExamBots Zambia interface with English, Bemba and Nyanja language choices, a question field and microphone control" loading="lazy"><figcaption>Language and voice interface</figcaption></figure>
+        </div>
+        <p class="stack">AI · Voice interfaces · Speech technology · Education technology</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>Dart</li>
+        <li>Flutter</li>
+        <li>C++</li>
+        <li>Python</li>
+        <li>UI/UX Design</li>
+        <li>Java (learning)</li>
+        <li>HTML &amp; CSS (learning)</li>
+        <li>PHP (learning)</li>
+        <li>SQL (learning)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <div class="contact-box">
+        <div><span>Email</span><em>Contact details to be added</em></div>
+        <div><span>Location</span>Zambia</div>
+        <div><span>LinkedIn</span><em>Profile link to be added</em></div>
+        <div>
+          <span> GitHub</span>
+          <a href="https://github.com/YOUR-USERNAME"
+   target="_blank"
+   class="github-btn">
+   <svg width="20" height="20" viewBox="0 0 24 24"
+        fill="currentColor" aria-hidden="true">
+     <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.74.08-.74 1.2.09 1.83 1.23 1.83 1.23 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.95 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.52.12-3.17 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.62-2.8 5.64-5.48 5.94.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57A12 12 0 0 0 12 .5Z"/>
+   </svg>
+   View my GitHub
+</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>&copy; 2026 Justin Towa · Computer Science Student &amp; Aspiring Software Engineer</footer>
+
+</body>
+</html>
